@@ -1,0 +1,5 @@
+-- AM dashboard V3 reforms (docs/plan/deliverradar-am-v3-reforms-plan.md).
+-- Client master page delivery-health metric cards all ship visible (unknown
+-- flag key = visible); cards whose data feed is not configured yet render
+-- their own empty states. Flip a section.client.* flag to NONE in the
+-- Features Control Center to hold one back.
